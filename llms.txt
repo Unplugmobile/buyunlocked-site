@@ -1,21 +1,29 @@
 # Buy Unlocked
 
-> Unlocked phones. Any carrier. Buy Unlocked is an online store, opening soon, for unlocked phones from Samsung, Google Pixel, Motorola, OnePlus, TCL and Apple, sold new, open-box and certified pre-owned (CPO), plus "Unlocked" bundles that pair a phone or phone accessories with something new to do. Buy Unlocked is a brand of LEK Telecom LLC, a Colorado company based in Denver.
+> Buy Unlocked sells "Unlocked" bundles that pair a phone or phone accessories with something new to do, plus gamer clicker keychains. The store is open at https://shop.buyunlocked.net. The first bundle, Game Unlocked, is on pre-order now for $49.99. Unlocked phones from Samsung, Google Pixel, Motorola, OnePlus, TCL and Apple (new, open-box and certified pre-owned) are planned but not listed yet. Buy Unlocked is a brand of LEK Telecom LLC, a Colorado company based in Denver.
 
-Brand line: "Freedom is the feature." Unlocked phones work on any carrier, prepaid or postpaid, at home or abroad. The store is not open for orders yet; visitors can join the email list to hear first.
+Brand line: "Freedom is the feature." Unlocked phones work on any carrier, prepaid or postpaid, at home or abroad.
+
+## Shop
+
+- [Game Unlocked](https://shop.buyunlocked.net/products/game-unlocked): Pre-order, $49.99. Mobile gaming kit with a phone cooler, 2 clip arms (clamps), a magnetic ring, 4 finger sleeves, a 2 m right angle USB-C to USB-C cable, a USB-A to USB-C cable and a gamer clicker (design varies). Charging block not included. Ages 13+.
+- [Clicker Keychains](https://shop.buyunlocked.net/products/gg-afk-w-clicker-keychain-clicky-mechanical-keycap-keychain-for-gamers): In stock. GG, AFK and W mechanical keycap clickers, $14.99 for the 3-Pack or $5.99 each.
+- Shipping: US addresses only, shipped from Colorado. Orders of $24.99 or more ship free with Standard shipping. [Shipping policy](https://shop.buyunlocked.net/policies/shipping-policy)
+- Returns: within 14 days of delivery, unused and in original packaging. Damaged or defective items are replaced or refunded in full. [Return policy](https://shop.buyunlocked.net/policies/refund-policy)
 
 ## Main pages
 
-- [Home](https://buyunlocked.net/): Unlocked phones by brand and condition, the Unlocked bundles, email sign-up and partnership info
+- [Home](https://buyunlocked.net/): The Unlocked bundles, clicker keychains, planned unlocked phones, email sign-up and partnership info
 - [Will it work?](https://buyunlocked.net/checker.html): Pick an unlocked phone and a US carrier (AT&T, T-Mobile, Verizon or Boost) to see whether it should work before you buy, including international models
 - [About](https://buyunlocked.net/about.html): Who runs Buy Unlocked (LEK Telecom LLC) and why
 - [Buy Unlocked vs. Google](https://buyunlocked.net/buy-unlocked-vs-google): How buying an unlocked phone from Buy Unlocked compares with the Google Store, including when Google is the better pick
 - [Buy Unlocked vs. Samsung](https://buyunlocked.net/buy-unlocked-vs-samsung): How buying an unlocked phone from Buy Unlocked compares with Samsung.com, including when Samsung is the better pick
+- [Clicker Keychains](https://buyunlocked.net/clickers.html): GG, AFK and W clicker keychains up close
 - [Links](https://buyunlocked.net/links/): All Buy Unlocked pages and social channels in one place
 
 ## Unlocked bundles
 
-- [Game Unlocked](https://buyunlocked.net/game-unlocked.html): Kit for mobile gamers with a phone cooler, magnetic ring, 4 finger sleeves, a 2 m right angle USB-C cable, a USB-A to USB-C cable and a gamer clicker (design varies). Ages 13+. The first bundle; coming soon
+- [Game Unlocked](https://buyunlocked.net/game-unlocked.html): Kit for mobile gamers with a phone cooler, 2 clip arms, a magnetic ring, 4 finger sleeves, a 2 m right angle USB-C cable, a USB-A to USB-C cable and a gamer clicker (design varies). Ages 13+. The first bundle; on pre-order now at https://shop.buyunlocked.net/products/game-unlocked
 - [Travel Unlocked](https://buyunlocked.net/travel-unlocked.html): Bundle for international trips with an unlocked phone, a travel eSIM for data abroad and open-ear earbuds, with live translation built into the phone and no subscription. Coming soon
 - Power Unlocked: An unlocked phone with portable power. Coming soon
 - Wellness Unlocked: An unlocked phone with wellness wearables. Coming soon
@@ -39,5 +47,7 @@ OEMs, distributors, carriers and MVNOs, and accessory and service brands can par
 
 ## Optional
 
+- [Return policy](https://shop.buyunlocked.net/policies/refund-policy)
+- [Shipping policy](https://shop.buyunlocked.net/policies/shipping-policy)
 - [Privacy policy](https://buyunlocked.net/privacy.html): How Buy Unlocked handles email sign-ups, analytics and messages
 - [Sitemap](https://buyunlocked.net/sitemap.xml)
